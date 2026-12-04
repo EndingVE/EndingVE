@@ -18,9 +18,9 @@ Portfolio & 3D architectural gallery: [aracena.dev](https://aracena.dev)
 
 ## Production Products (Private Repositories)
 
-- **[GanaderiAPP](https://ganaderiapp.tech)** — Cross-platform offline-first livestock management SaaS (Web, Tauri Desktop, Android) with 16 operational modules.
-- **BFX Athlete** — Cross-platform membership and training platform for BodyfusionX athletes (Expo / React Native, Supabase, Garmin integration).
-- **[Mérida 3D](https://merida3d.aracena.dev)** — Free public 2D vector replica of all 23 municipalities of Mérida State (326,819 buildings) and interactive 3D architectural model (16,382 buildings, 24 heritage landmarks, 5 Mukumbarí Cable Car stations).
+- **[GanaderiAPP](https://ganaderiapp.tech)** — Cross-platform offline-first livestock management SaaS (Web, Tauri Desktop, Android) with 16 operational modules · [case study](https://aracena.dev/en/projects/ganaderiapp/).
+- **[BFX Athlete](https://bodyfusionx.com)** — Mobile and web platform for HYROX athletes (Open, Pro, Doubles) with 12-week training plans, AI coach, Garmin Connect & Strava sync, and Shopify Liquid integration (Expo / React Native Web, TypeScript, Supabase) · [case study](https://aracena.dev/en/projects/bfx-athlete/).
+- **[Mérida 3D](https://merida3d.aracena.dev)** — Free public 2D vector replica of all 23 municipalities of Mérida State (326,819 buildings) and interactive 3D architectural model (16,382 buildings, 24 heritage landmarks, 5 Mukumbarí Cable Car stations) · [case study](https://aracena.dev/en/projects/merida-3d/).
 - **[aracena.dev](https://aracena.dev)** — Interactive 3D gallery and editorial catalog built with Astro, React Three Fiber, and Three.js.
 
 ## Core Stack
