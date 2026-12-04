@@ -1,0 +1,33 @@
+# Stefano Aracena
+
+Software, offline-first apps, and applied AI builder working across Latin America and the US.  
+Portfolio & 3D architectural gallery: [aracena.dev](https://aracena.dev)
+
+## Public Projects
+
+| Project | Stack | Summary |
+| :--- | :--- | :--- |
+| [Fork-Hex-APK](https://github.com/EndingVE/Fork-Hex-APK) | Kotlin · Android · Whisper / Orukeet | Standalone Android keyboard and on-device voice dictation fork of Hex. |
+| [Codex-Windows-Port](https://github.com/EndingVE/Codex-Windows-Port) | Rust · Tauri v2 · Windows | System tray monitor for AI coding provider usage limits (Windows port of CodexBar). |
+| [Eco-Windows-Recorder](https://github.com/EndingVE/Eco-Windows-Recorder) | Rust · Tauri v2 · WASAPI | Minimalist Windows 11 recorder capturing microphone and system audio loopback to WAV. |
+
+## Active Forks
+
+- [hex](https://github.com/EndingVE/hex) — Personal fork of `anomalyco/hex`. Custom theme and UI work lives on branch `stefano/temas`.
+- [Lichii-Frizti](https://github.com/EndingVE/Lichii-Frizti) — Personal fork of `zortos293/Lichii`. Custom Windows build branch: `build-frizti-v3`.
+
+## Production Products (Private Repositories)
+
+- **[GanaderiAPP](https://ganaderiapp.tech)** — Cross-platform offline-first livestock management SaaS (Web, Tauri Desktop, Android) with 16 operational modules.
+- **BFX Athlete** — Cross-platform membership and training platform for BodyfusionX athletes (Expo / React Native, Supabase, Garmin integration).
+- **[aracena.dev](https://aracena.dev)** — Interactive 3D gallery and editorial catalog built with Astro, React Three Fiber, and Three.js.
+
+## Core Stack
+
+`TypeScript` · `React` · `Astro` · `Rust / Tauri` · `Kotlin / Android` · `Python` · `Supabase` · `Three.js`
+
+## Contact
+
+- Web: [aracena.dev](https://aracena.dev)
+- Email: [stefano@aracena.dev](mailto:stefano@aracena.dev)
+- Telegram: [@StefanoAracena](https://t.me/StefanoAracena)
